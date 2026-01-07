@@ -1,0 +1,37 @@
+<!-- <?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+
+  <ScreenOverlay>
+    <name>LG Logo</name>
+
+    <Icon>
+      <href>file:///home/lg/earth/media/lg_logo.png</href>
+    </Icon>
+
+
+    <overlayXY x="0" y="0.5" xunits="fraction" yunits="fraction"/>
+    <screenXY  x="0" y="0.5" xunits="fraction" yunits="fraction"/>
+
+    
+    <size x="0.35" y="0.35" xunits="fraction" yunits="fraction"/>
+
+  </ScreenOverlay>
+
+</Document>
+</kml> -->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <ScreenOverlay>
+    <name>LG Logo</name>
+    <Icon>
+      <href>https://upload.wikimedia.org/wikipedia/commons/2/24/LG_Logo.png</href>
+    </Icon>
+    <overlayXY x="0" y="1" xunits="fraction" yunits="fraction"/>
+    <screenXY x="0" y="1" xunits="fraction" yunits="fraction"/>
+    <size x="0.3" y="0.3" xunits="fraction" yunits="fraction"/>
+  </ScreenOverlay>
+</Document>
+</kml>

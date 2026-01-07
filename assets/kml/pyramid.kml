@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+
+<Placemark>
+  <name>My 3D Pyramid Asset</name>
+
+  <Model>
+    <altitudeMode>relativeToGround</altitudeMode>
+
+    <Location>
+      <latitude>28.6139</latitude>
+      <longitude>77.2140</longitude>
+      <altitude>0</altitude>
+    </Location>
+
+    <Scale>
+      <x>150</x>
+      <y>150</y>
+      <z>150</z>
+    </Scale>
+
+    <Link>
+      <href>http://192.168.1.8:81/assets/pyramid/pyramid.dae</href>
+    </Link>
+
+  </Model>
+</Placemark>
+
+</Document>
+</kml>

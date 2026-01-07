@@ -1,3 +1,3 @@
-# lg_task2_basic
+# lg_basic_controller_app
 
 A Flutter application , built to interact with LG rig 
